@@ -203,3 +203,7 @@ socket.on("typing", ({ name, isTyping }) => {
   else typers.delete(name);
   renderTyping();
 });
+
+window.addEventListener("pagehide", () => {
+  socket.disconnect();
+});
