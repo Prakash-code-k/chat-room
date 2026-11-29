@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat Room</title>
+    <link rel="stylesheet" href="background.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orbit" aria-hidden="true">
+      <div class="orbital-loader">
+        <div class="core-system">
+          <div class="core-halo"></div>
+          <div class="core-outer-ring"></div>
+          <div class="core-secondary-ring"></div>
+          <div class="core-thin-ring"></div>
+          <div class="core-inner-glow"></div>
+          <div class="core-micro-center"></div>
+        </div>
+
+        <div class="pulse-system">
+          <div class="pulse-ring pulse-ring-1"></div>
+          <div class="pulse-ring pulse-ring-2"></div>
+          <div class="pulse-ring pulse-ring-3"></div>
+        </div>
+
+        <div class="orbit-system orbit-1">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-circle"></div>
+            <div class="object-trail"></div>
+          </div>
+        </div>
+
+        <div class="orbit-system orbit-2">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-ring"></div>
+          </div>
+        </div>
+
+        <div class="orbit-system orbit-3">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-bright-point"></div>
+          </div>
+        </div>
+
+        <div class="orbit-system orbit-4">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-diamond"></div>
+          </div>
+        </div>
+
+        <div class="orbit-system orbit-5">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-line"></div>
+          </div>
+        </div>
+
+        <div class="orbit-system orbit-6">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-square"></div>
+          </div>
+        </div>
+
+        <div class="orbit-system orbit-7">
+          <div class="orbit-path"></div>
+          <div class="orbit-object-wrapper">
+            <div class="orbit-object obj-fragment"></div>
+          </div>
+        </div>
+
+        <div class="particle-system">
+          <div class="particle p1"></div>
+          <div class="particle p2"></div>
+          <div class="particle p3"></div>
+          <div class="particle p4"></div>
+          <div class="particle p5"></div>
+          <div class="particle p6"></div>
+          <div class="particle p7"></div>
+          <div class="particle p8"></div>
+          <div class="particle p9"></div>
+          <div class="particle p10"></div>
+          <div class="particle p11"></div>
+          <div class="particle p12"></div>
+          <div class="particle p13"></div>
+          <div class="particle p14"></div>
+          <div class="particle p15"></div>
+        </div>
+
+        <div class="energy-fragments">
+          <div class="energy-fragment ef1"></div>
+          <div class="energy-fragment ef2"></div>
+          <div class="energy-fragment ef3"></div>
+        </div>
+      </div>
+    </div>
+
+    <form id="join" class="join-form" autocomplete="off">
+      <p class="join-heading">Chat Room</p>
+
+      <div class="join-field">
+        <svg class="join-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M13.106 7.222c0-2.967-2.249-5.032-5.482-5.032-3.35 0-5.646 2.318-5.646 5.702 0 3.493 2.235 5.708 5.762 5.708.862 0 1.689-.123 2.304-.335v-.862c-.43.199-1.354.328-2.29.328-2.926 0-4.813-1.88-4.813-4.798 0-2.844 1.921-4.881 4.594-4.881 2.735 0 4.608 1.688 4.608 4.156 0 1.682-.554 2.769-1.416 2.769-.492 0-.772-.28-.772-.76V5.206H8.923v.834h-.11c-.266-.595-.881-.964-1.6-.964-1.4 0-2.378 1.162-2.378 2.823 0 1.737.957 2.906 2.379 2.906.8 0 1.415-.39 1.709-1.087h.11c.081.67.703 1.148 1.503 1.148 1.572 0 2.57-1.415 2.57-3.643zm-7.177.704c0-1.197.54-1.907 1.456-1.907.93 0 1.524.738 1.524 1.907S8.308 9.84 7.371 9.84c-.895 0-1.442-.725-1.442-1.914z"></path>
+        </svg>
+        <input id="name" class="join-input" placeholder="Your name" maxlength="20" required />
+      </div>
+
+      <div class="join-field">
+        <svg class="join-icon join-icon-stroke" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16">
+          <path d="M6 2 4.5 14M11.5 2 10 14M2.5 5.5h12M1.5 10.5h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+        </svg>
+        <input id="room" class="join-input" placeholder="Room name" maxlength="20" required />
+      </div>
+
+      <p id="joinError" class="join-error" role="alert"></p>
+
+      <div class="join-actions">
+        <button class="join-btn" type="submit">
+          <span class="join-btn-text">Join</span>
+          <svg class="join-btn-arrow" viewBox="0 0 448 512" height="1em" xmlns="http://www.w3.org/2000/svg"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path></svg>
+        </button>
+      </div>
+    </form>
+
+    <div id="chat">
+      <aside>
+        <h2 id="roomName"></h2>
+        <h3>Online</h3>
+        <ul id="users"></ul>
+      </aside>
+
+      <main>
+        <header class="chat-header">
+          <span id="roomTitle"></span>
+          <span id="onlineCount"></span>
+        </header>
+
+        <div id="messages"></div>
+
+        <div id="typing">
+          <span id="typingText"></span>
+          <div class="typing-loader">
+            <div class="tl-circle"><div class="tl-dot"></div><div class="tl-outline"></div></div>
+            <div class="tl-circle"><div class="tl-dot"></div><div class="tl-outline"></div></div>
+            <div class="tl-circle"><div class="tl-dot"></div><div class="tl-outline"></div></div>
+            <div class="tl-circle"><div class="tl-dot"></div><div class="tl-outline"></div></div>
+          </div>
+        </div>
+
+        <form id="form" class="message-box">
+          <input id="input" required placeholder="Message..." type="text" autocomplete="off" maxlength="500" />
+          <button type="submit" aria-label="Send">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 664 663">
+              <path fill="none" d="M646.293 331.888L17.7538 17.6187L155.245 331.888M646.293 331.888L17.753 646.157L155.245 331.888M646.293 331.888L318.735 330.228L155.245 331.888"></path>
+              <path stroke-linejoin="round" stroke-linecap="round" stroke-width="33.67" stroke="#6c6c6c" d="M646.293 331.888L17.7538 17.6187L155.245 331.888M646.293 331.888L17.753 646.157L155.245 331.888M646.293 331.888L318.735 330.228L155.245 331.888"></path>
+            </svg>
+          </button>
+        </form>
+      </main>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
